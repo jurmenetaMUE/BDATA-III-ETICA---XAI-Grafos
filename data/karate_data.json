@@ -1,0 +1,1026 @@
+{
+  "metadata": {
+    "dataset": "Zachary Karate Club",
+    "embeddings": "simulated",
+    "seed": 42,
+    "weighted_metrics": false,
+    "node_count": 34,
+    "edge_count": 78
+  },
+  "nodes": [
+    {
+      "id": 0,
+      "z1": -0.4433490221,
+      "z2": 2.4559109906,
+      "degree": 16,
+      "degree_centrality": 0.4848484848,
+      "betweenness": 0.4376352814,
+      "closeness": 0.5689655172,
+      "eigenvector": 0.3554834942,
+      "pagerank": 0.0970018176,
+      "clustering": 0.15,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        17,
+        19,
+        21,
+        31
+      ]
+    },
+    {
+      "id": 1,
+      "z1": -1.8784241126,
+      "z2": 1.2612426965,
+      "degree": 9,
+      "degree_centrality": 0.2727272727,
+      "betweenness": 0.0539366883,
+      "closeness": 0.4852941176,
+      "eigenvector": 0.2659538705,
+      "pagerank": 0.052878391,
+      "clustering": 0.3333333333,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        2,
+        3,
+        7,
+        13,
+        17,
+        19,
+        21,
+        30
+      ]
+    },
+    {
+      "id": 2,
+      "z1": -1.026259478,
+      "z2": 1.0225373266,
+      "degree": 10,
+      "degree_centrality": 0.303030303,
+      "betweenness": 0.1436568062,
+      "closeness": 0.5593220339,
+      "eigenvector": 0.31718939,
+      "pagerank": 0.057078423,
+      "clustering": 0.2444444444,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1,
+        3,
+        7,
+        8,
+        9,
+        13,
+        27,
+        28,
+        32
+      ]
+    },
+    {
+      "id": 3,
+      "z1": -1.2908682947,
+      "z2": -0.0169020008,
+      "degree": 6,
+      "degree_centrality": 0.1818181818,
+      "betweenness": 0.0119092713,
+      "closeness": 0.4647887324,
+      "eigenvector": 0.2111740783,
+      "pagerank": 0.0358606432,
+      "clustering": 0.6666666667,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1,
+        2,
+        7,
+        12,
+        13
+      ]
+    },
+    {
+      "id": 4,
+      "z1": -2.3312755051,
+      "z2": -0.6003652874,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.0006313131,
+      "closeness": 0.3793103448,
+      "eigenvector": 0.0759664588,
+      "pagerank": 0.021979407,
+      "clustering": 0.6666666667,
+      "core_number": 3,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        6,
+        10
+      ]
+    },
+    {
+      "id": 5,
+      "z1": -2.0303893086,
+      "z2": 0.1122271565,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0299873737,
+      "closeness": 0.3837209302,
+      "eigenvector": 0.0794805779,
+      "pagerank": 0.0291133417,
+      "clustering": 0.5,
+      "core_number": 3,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        6,
+        10,
+        16
+      ]
+    },
+    {
+      "id": 6,
+      "z1": -1.5298823401,
+      "z2": 0.1446586407,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0299873737,
+      "closeness": 0.3837209302,
+      "eigenvector": 0.0794805779,
+      "pagerank": 0.0291133417,
+      "clustering": 0.5,
+      "core_number": 3,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        4,
+        5,
+        16
+      ]
+    },
+    {
+      "id": 7,
+      "z1": -1.7606849073,
+      "z2": 0.0746236747,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0,
+      "closeness": 0.44,
+      "eigenvector": 0.170955115,
+      "pagerank": 0.024490758,
+      "clustering": 1.0,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 8,
+      "z1": -1.515307848,
+      "z2": -0.1520921741,
+      "degree": 5,
+      "degree_centrality": 0.1515151515,
+      "betweenness": 0.0559268278,
+      "closeness": 0.515625,
+      "eigenvector": 0.2274050915,
+      "pagerank": 0.0297653392,
+      "clustering": 0.5,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        2,
+        30,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 9,
+      "z1": 1.349303765,
+      "z2": -0.4268569415,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0008477633,
+      "closeness": 0.4342105263,
+      "eigenvector": 0.1026751903,
+      "pagerank": 0.0143089503,
+      "clustering": 0.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        2,
+        33
+      ]
+    },
+    {
+      "id": 10,
+      "z1": -1.3406238979,
+      "z2": -0.2709568287,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.0006313131,
+      "closeness": 0.3793103448,
+      "eigenvector": 0.0759664588,
+      "pagerank": 0.021979407,
+      "clustering": 0.6666666667,
+      "core_number": 3,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        4,
+        5
+      ]
+    },
+    {
+      "id": 11,
+      "z1": -1.3777728226,
+      "z2": -0.6278889383,
+      "degree": 1,
+      "degree_centrality": 0.0303030303,
+      "betweenness": 0.0,
+      "closeness": 0.3666666667,
+      "eigenvector": 0.0528541695,
+      "pagerank": 0.0095649169,
+      "clustering": 0.0,
+      "core_number": 1,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0
+      ]
+    },
+    {
+      "id": 12,
+      "z1": -1.6268892559,
+      "z2": -0.2031133322,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.0842519209,
+      "pagerank": 0.0146451865,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        3
+      ]
+    },
+    {
+      "id": 13,
+      "z1": -1.1401875422,
+      "z2": 0.1590946655,
+      "degree": 5,
+      "degree_centrality": 0.1515151515,
+      "betweenness": 0.0458633959,
+      "closeness": 0.515625,
+      "eigenvector": 0.2264696984,
+      "pagerank": 0.029536315,
+      "clustering": 0.6,
+      "core_number": 4,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1,
+        2,
+        3,
+        33
+      ]
+    },
+    {
+      "id": 14,
+      "z1": 1.8136282698,
+      "z2": -0.2704936575,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.1014062785,
+      "pagerank": 0.0145351615,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": 15,
+      "z1": 1.349247638,
+      "z2": -0.4844607302,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.1014062785,
+      "pagerank": 0.0145351615,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": 16,
+      "z1": -1.5209372256,
+      "z2": -0.406921615,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.2844827586,
+      "eigenvector": 0.0236347943,
+      "pagerank": 0.0167853781,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Mr. Hi",
+      "neighbors": [
+        5,
+        6
+      ]
+    },
+    {
+      "id": 17,
+      "z1": -1.9856089103,
+      "z2": -0.2871625255,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.375,
+      "eigenvector": 0.0923967567,
+      "pagerank": 0.0145588598,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 18,
+      "z1": 1.9574576055,
+      "z2": -1.0181179415,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.1014062785,
+      "pagerank": 0.0145351615,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": 19,
+      "z1": -1.5858477594,
+      "z2": -0.4236817876,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.0324750481,
+      "closeness": 0.5,
+      "eigenvector": 0.1479113401,
+      "pagerank": 0.0196044167,
+      "clustering": 0.3333333333,
+      "core_number": 3,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1,
+        33
+      ]
+    },
+    {
+      "id": 20,
+      "z1": 1.5852981728,
+      "z2": -0.6727438335,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.1014062785,
+      "pagerank": 0.0145351615,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": 21,
+      "z1": -1.8883253405,
+      "z2": -0.7317206514,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.375,
+      "eigenvector": 0.0923967567,
+      "pagerank": 0.0145588598,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Mr. Hi",
+      "neighbors": [
+        0,
+        1
+      ]
+    },
+    {
+      "id": 22,
+      "z1": 2.0778894685,
+      "z2": -0.6044131925,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3707865169,
+      "eigenvector": 0.1014062785,
+      "pagerank": 0.0145351615,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        32,
+        33
+      ]
+    },
+    {
+      "id": 23,
+      "z1": 1.5516426565,
+      "z2": 0.6040656824,
+      "degree": 5,
+      "degree_centrality": 0.1515151515,
+      "betweenness": 0.0176136364,
+      "closeness": 0.3928571429,
+      "eigenvector": 0.1501232869,
+      "pagerank": 0.0315209153,
+      "clustering": 0.4,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        25,
+        27,
+        29,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 24,
+      "z1": 1.494531424,
+      "z2": -0.6148377524,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.002209596,
+      "closeness": 0.375,
+      "eigenvector": 0.0570537356,
+      "pagerank": 0.021075455,
+      "clustering": 0.3333333333,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        25,
+        27,
+        31
+      ]
+    },
+    {
+      "id": 25,
+      "z1": 1.5171001576,
+      "z2": 0.0271005622,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.0038404882,
+      "closeness": 0.375,
+      "eigenvector": 0.0592082025,
+      "pagerank": 0.0210056282,
+      "clustering": 0.3333333333,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        23,
+        24,
+        31
+      ]
+    },
+    {
+      "id": 26,
+      "z1": 1.8363082149,
+      "z2": -1.0971178246,
+      "degree": 2,
+      "degree_centrality": 0.0606060606,
+      "betweenness": 0.0,
+      "closeness": 0.3626373626,
+      "eigenvector": 0.0755819222,
+      "pagerank": 0.0150433954,
+      "clustering": 1.0,
+      "core_number": 2,
+      "community": "Officer",
+      "neighbors": [
+        29,
+        33
+      ]
+    },
+    {
+      "id": 27,
+      "z1": 1.7217700971,
+      "z2": -0.2326900797,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0223334536,
+      "closeness": 0.4583333333,
+      "eigenvector": 0.1334793268,
+      "pagerank": 0.0256388035,
+      "clustering": 0.1666666667,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        2,
+        23,
+        24,
+        33
+      ]
+    },
+    {
+      "id": 28,
+      "z1": 1.7899453373,
+      "z2": -0.2548332891,
+      "degree": 3,
+      "degree_centrality": 0.0909090909,
+      "betweenness": 0.001794733,
+      "closeness": 0.4520547945,
+      "eigenvector": 0.1310792563,
+      "pagerank": 0.0195729605,
+      "clustering": 0.3333333333,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        2,
+        31,
+        33
+      ]
+    },
+    {
+      "id": 29,
+      "z1": 1.7934426834,
+      "z2": 0.0896974968,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0029220779,
+      "closeness": 0.3837209302,
+      "eigenvector": 0.1349652867,
+      "pagerank": 0.0262872628,
+      "clustering": 0.6666666667,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        23,
+        26,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 30,
+      "z1": 2.3633520338,
+      "z2": 0.1334489837,
+      "degree": 4,
+      "degree_centrality": 0.1212121212,
+      "betweenness": 0.0144119769,
+      "closeness": 0.4583333333,
+      "eigenvector": 0.1747602783,
+      "pagerank": 0.0245893365,
+      "clustering": 0.5,
+      "core_number": 4,
+      "community": "Officer",
+      "neighbors": [
+        1,
+        8,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 31,
+      "z1": 1.1601978148,
+      "z2": 0.5548242984,
+      "degree": 6,
+      "degree_centrality": 0.1818181818,
+      "betweenness": 0.1382756133,
+      "closeness": 0.5409836066,
+      "eigenvector": 0.1910362698,
+      "pagerank": 0.0371566359,
+      "clustering": 0.2,
+      "core_number": 3,
+      "community": "Officer",
+      "neighbors": [
+        0,
+        24,
+        25,
+        28,
+        32,
+        33
+      ]
+    },
+    {
+      "id": 32,
+      "z1": 1.1056351891,
+      "z2": 1.3329982468,
+      "degree": 12,
+      "degree_centrality": 0.3636363636,
+      "betweenness": 0.145247114,
+      "closeness": 0.515625,
+      "eigenvector": 0.3086510477,
+      "pagerank": 0.0716921301,
+      "clustering": 0.196969697,
+      "core_number": 4,
+      "community": "Officer",
+      "neighbors": [
+        2,
+        8,
+        14,
+        15,
+        18,
+        20,
+        22,
+        23,
+        29,
+        30,
+        31,
+        33
+      ]
+    },
+    {
+      "id": 33,
+      "z1": 0.6008845082,
+      "z2": 2.2748116079,
+      "degree": 17,
+      "degree_centrality": 0.5151515152,
+      "betweenness": 0.3040749759,
+      "closeness": 0.55,
+      "eigenvector": 0.373371213,
+      "pagerank": 0.1009179167,
+      "clustering": 0.1102941176,
+      "core_number": 4,
+      "community": "Officer",
+      "neighbors": [
+        8,
+        9,
+        13,
+        14,
+        15,
+        18,
+        19,
+        20,
+        22,
+        23,
+        26,
+        27,
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1
+    },
+    {
+      "source": 0,
+      "target": 2
+    },
+    {
+      "source": 0,
+      "target": 3
+    },
+    {
+      "source": 0,
+      "target": 4
+    },
+    {
+      "source": 0,
+      "target": 5
+    },
+    {
+      "source": 0,
+      "target": 6
+    },
+    {
+      "source": 0,
+      "target": 7
+    },
+    {
+      "source": 0,
+      "target": 8
+    },
+    {
+      "source": 0,
+      "target": 10
+    },
+    {
+      "source": 0,
+      "target": 11
+    },
+    {
+      "source": 0,
+      "target": 12
+    },
+    {
+      "source": 0,
+      "target": 13
+    },
+    {
+      "source": 0,
+      "target": 17
+    },
+    {
+      "source": 0,
+      "target": 19
+    },
+    {
+      "source": 0,
+      "target": 21
+    },
+    {
+      "source": 0,
+      "target": 31
+    },
+    {
+      "source": 1,
+      "target": 2
+    },
+    {
+      "source": 1,
+      "target": 3
+    },
+    {
+      "source": 1,
+      "target": 7
+    },
+    {
+      "source": 1,
+      "target": 13
+    },
+    {
+      "source": 1,
+      "target": 17
+    },
+    {
+      "source": 1,
+      "target": 19
+    },
+    {
+      "source": 1,
+      "target": 21
+    },
+    {
+      "source": 1,
+      "target": 30
+    },
+    {
+      "source": 2,
+      "target": 3
+    },
+    {
+      "source": 2,
+      "target": 7
+    },
+    {
+      "source": 2,
+      "target": 8
+    },
+    {
+      "source": 2,
+      "target": 9
+    },
+    {
+      "source": 2,
+      "target": 13
+    },
+    {
+      "source": 2,
+      "target": 27
+    },
+    {
+      "source": 2,
+      "target": 28
+    },
+    {
+      "source": 2,
+      "target": 32
+    },
+    {
+      "source": 3,
+      "target": 7
+    },
+    {
+      "source": 3,
+      "target": 12
+    },
+    {
+      "source": 3,
+      "target": 13
+    },
+    {
+      "source": 4,
+      "target": 6
+    },
+    {
+      "source": 4,
+      "target": 10
+    },
+    {
+      "source": 5,
+      "target": 6
+    },
+    {
+      "source": 5,
+      "target": 10
+    },
+    {
+      "source": 5,
+      "target": 16
+    },
+    {
+      "source": 6,
+      "target": 16
+    },
+    {
+      "source": 8,
+      "target": 30
+    },
+    {
+      "source": 8,
+      "target": 32
+    },
+    {
+      "source": 8,
+      "target": 33
+    },
+    {
+      "source": 9,
+      "target": 33
+    },
+    {
+      "source": 13,
+      "target": 33
+    },
+    {
+      "source": 14,
+      "target": 32
+    },
+    {
+      "source": 14,
+      "target": 33
+    },
+    {
+      "source": 15,
+      "target": 32
+    },
+    {
+      "source": 15,
+      "target": 33
+    },
+    {
+      "source": 18,
+      "target": 32
+    },
+    {
+      "source": 18,
+      "target": 33
+    },
+    {
+      "source": 19,
+      "target": 33
+    },
+    {
+      "source": 20,
+      "target": 32
+    },
+    {
+      "source": 20,
+      "target": 33
+    },
+    {
+      "source": 22,
+      "target": 32
+    },
+    {
+      "source": 22,
+      "target": 33
+    },
+    {
+      "source": 23,
+      "target": 25
+    },
+    {
+      "source": 23,
+      "target": 27
+    },
+    {
+      "source": 23,
+      "target": 29
+    },
+    {
+      "source": 23,
+      "target": 32
+    },
+    {
+      "source": 23,
+      "target": 33
+    },
+    {
+      "source": 24,
+      "target": 25
+    },
+    {
+      "source": 24,
+      "target": 27
+    },
+    {
+      "source": 24,
+      "target": 31
+    },
+    {
+      "source": 25,
+      "target": 31
+    },
+    {
+      "source": 26,
+      "target": 29
+    },
+    {
+      "source": 26,
+      "target": 33
+    },
+    {
+      "source": 27,
+      "target": 33
+    },
+    {
+      "source": 28,
+      "target": 31
+    },
+    {
+      "source": 28,
+      "target": 33
+    },
+    {
+      "source": 29,
+      "target": 32
+    },
+    {
+      "source": 29,
+      "target": 33
+    },
+    {
+      "source": 30,
+      "target": 32
+    },
+    {
+      "source": 30,
+      "target": 33
+    },
+    {
+      "source": 31,
+      "target": 32
+    },
+    {
+      "source": 31,
+      "target": 33
+    },
+    {
+      "source": 32,
+      "target": 33
+    }
+  ]
+}
